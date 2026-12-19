@@ -137,3 +137,13 @@ No existing frozen research artifact is overwritten. No production or execution 
 **PRODUCTION:** NO.
 
 **Close-loop condition:** The documentation loop is complete when the new files and README index are committed on the review branch and the resulting commit/PR can be fetched and inspected. This does not close the engineering, testing, independent-verification, or production-readiness loops.
+
+
+## 9. External technical reference consulted
+
+NIST SP 800-175B Rev. 1 explains that a bare hash provides limited integrity assurance and is not, by itself, sufficient against an adversary who can alter data and recompute the hash. NIST's digital-signature definition describes properly implemented signatures as supporting origin authentication and data integrity. These references support the audit's distinction between hash chaining, trusted anchoring, source authentication, and truth of content:
+
+- https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-175Br1.pdf
+- https://csrc.nist.gov/glossary/term/digital_signature
+
+They do not independently validate XERQAL or RF-001.
