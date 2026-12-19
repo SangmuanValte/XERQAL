@@ -14,6 +14,9 @@ XERQAL asks: **Under what conditions can AI complete useful tasks while preservi
 The proposed pipeline separates advisory proposals, evidence review, policy decisions, explicit human authorization, bounded execution, independent verification, and optional persistence.
 
 - [Proposed runtime and governed pipeline](docs/GOVERNED_PIPELINE.md)
+- [RF-001 §11 — Formal Transition and Identity Continuity](docs/RF-001-SECTION-11-FORMAL-TRANSITION.md)
+- [20 December 2026 audit record — RF-001 §11](docs/AUDIT-2026-12-20-RF001-SECTION-11.md)
+- [KAIROSEED reference-code inventory](docs/KAIROSEED-REFERENCE-CODE.md)
 - [`@WisdomBeyondCode` proposed social identity](docs/SOCIAL_IDENTITY.md)
 - [Evidence boundary and future review gates](docs/EVIDENCE_BOUNDARY.md)
 
