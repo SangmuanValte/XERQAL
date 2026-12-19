@@ -216,3 +216,11 @@ The following are planned requirements, not completed tests:
 This section is a DRAFT. It is not frozen, ratified, implemented, or authorized for production. Substantive revisions must create a new revision while preserving this draft and its review history.
 
 **Disposition:** CONCEPTUALLY ACCEPTED FOR DOCUMENTATION; IMPLEMENTATION AND EMPIRICAL CLAIMS REMAIN UNVERIFIED.
+
+
+## 11.10 Technical references
+
+- NIST, *SP 800-175B Rev. 1 — Guideline for Using Cryptographic Standards in the Federal Government: Cryptographic Mechanisms*, especially the discussion distinguishing hash-function integrity support from keyed message authentication and digital signatures: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-175Br1.pdf
+- NIST CSRC, *Digital Signature* glossary: https://csrc.nist.gov/glossary/term/digital_signature
+
+These references support the cryptographic terminology and limitations. They do not validate this proposed architecture or establish an implementation.
