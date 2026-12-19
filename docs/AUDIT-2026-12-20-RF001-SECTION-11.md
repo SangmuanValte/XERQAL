@@ -147,3 +147,34 @@ NIST SP 800-175B Rev. 1 explains that a bare hash provides limited integrity ass
 - https://csrc.nist.gov/glossary/term/digital_signature
 
 They do not independently validate XERQAL or RF-001.
+
+
+## 10. Repository publication and CI observation
+
+- **Draft pull request:** https://github.com/SangmuanValte/XERQAL/pull/2
+- **PR number:** 2
+- **Head branch:** `docs/rf001-section-11-2026-12-20`
+- **Head commit observed:** `b888aea7c77d4d8ef49bca4514af5c1d48e093bf`
+- **Changed files reported by GitHub:** 4
+- **Diff summary reported by GitHub:** 476 additions, 0 deletions
+- **PR state:** OPEN / DRAFT / NOT MERGED
+- **Mergeability at inspection:** GitHub reported mergeable = true; no merge was performed.
+- **Combined commit statuses:** none returned.
+- **Push workflow runs queried for the head commit:** none returned.
+
+No CI result is inferred from an empty status/workflow response. The absence of returned runs is not a test PASS.
+
+## 11. Documentation-loop disposition
+
+The documentation loop is closed at the **draft pull-request handoff**: the section, audit record, code inventory, and README navigation are committed to the review branch and the draft PR is open for human review.
+
+The following loops remain open:
+
+- implementation;
+- deterministic transition tests;
+- adversarial and replay tests;
+- RNN evaluation;
+- independent verification;
+- production authorization.
+
+No merge, freeze, ratification, deployment, or execution authorization was performed.
