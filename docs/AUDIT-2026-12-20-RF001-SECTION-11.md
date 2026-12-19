@@ -154,9 +154,8 @@ They do not independently validate XERQAL or RF-001.
 - **Draft pull request:** https://github.com/SangmuanValte/XERQAL/pull/2
 - **PR number:** 2
 - **Head branch:** `docs/rf001-section-11-2026-12-20`
-- **Head commit observed:** `44f0532087efa75cabaa1dec152976af38d5cea3`
 - **Changed files reported by GitHub:** 4
-- **Latest diff summary reported by GitHub:** 507 additions, 0 deletions
+- **Changed files reported by GitHub:** 4; line totals are dynamic and are not treated as acceptance evidence.
 - **PR state:** OPEN / DRAFT / NOT MERGED
 - **Mergeability observations:** GitHub returned differing values across reads (true on one read, false on the latest read); treat mergeability as unresolved and recheck before any merge. No merge was performed.
 - **Combined commit statuses:** none returned.
